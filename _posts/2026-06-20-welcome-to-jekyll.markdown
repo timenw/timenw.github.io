@@ -1,29 +1,23 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
-date:   2026-06-20 01:41:48 +0000
-categories: jekyll update
+title: "Welcome to My Tech Blog"
+date: 2026-06-20
+categories: general
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 
-Jekyll requires blog post files to be named according to the following format:
+Welcome to my personal tech blog! This is where I share my thoughts on software engineering, AI, and emerging technologies.
 
-`YEAR-MONTH-DAY-title.MARKUP`
+## What to Expect
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+I'll be writing about:
 
-Jekyll also offers powerful support for code snippets:
+- **AI & Machine Learning** — Practical insights from building AI systems
+- **Software Architecture** — Patterns, best practices, and lessons learned
+- **Open Source** — Projects I'm working on and contributing to
+- **Tech Deep Dives** — Detailed explorations of interesting technologies
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+## Why This Blog
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+The best way to learn is to teach. Writing forces clarity of thought and helps me organize my understanding of complex topics.
 
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+Stay tuned for more posts!
